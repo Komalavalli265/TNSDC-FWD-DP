@@ -1,0 +1,26 @@
+body {
+  font-family: 'Inter', sans-serif;
+  cursor: auto;
+}
+
+/* Education Section */
+.education-section {
+  transition: all 0.3s ease-in-out;
+}
+
+.education-section:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 2px solid #a855f7; /* purple-500 */
+}
+
+.education-box {
+  text-align: center;
+  font-size: 1.125rem; /* text-lg */
+  color: #374151; /* gray-700 */
+  line-height: 1.75rem;
+}
+
+.education-box p {
+  margin-bottom: 0.75rem;
+}
